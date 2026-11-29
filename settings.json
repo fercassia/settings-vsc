@@ -105,7 +105,6 @@
 	"explorer.confirmDragAndDrop": false,
 	"security.workspace.trust.untrustedFiles": "open",
 	"eslint.useFlatConfig": false,
-	"workbench.colorTheme": "GitHub Dark Colorblind (Beta)",
 	"editor.indentSize": "tabSize",
 	"editor.linkedEditing": true,
 	"editor.rulers": [
@@ -132,4 +131,5 @@
 	"trailing-spaces.includeEmptyLines": false,
 	"terminal.integrated.tabs.hideCondition": "never",
 	"terminal.integrated.enablePersistentSessions": false,
+	"workbench.colorTheme": "Sublime Material Theme - Dark",
 }

@@ -108,14 +108,6 @@
 	"redhat.telemetry.enabled": true,
 	"workbench.colorTheme": "Omni Dracula Theme Contrast",
 	"editor.indentSize": "tabSize",
-
-	"java.configuration.runtimes": [
-		{
-			"name": "JavaSE-21",
-			"path": "/usr/lib/jvm/java-21-openjdk-amd64",
-			"default": true
-		}
-	],
 	"editor.linkedEditing": true,
 	"editor.rulers": [
 		{
@@ -141,44 +133,4 @@
 	"trailing-spaces.includeEmptyLines": false,
 	"terminal.integrated.tabs.hideCondition": "never",
 	"terminal.integrated.enablePersistentSessions": false,
-	"java.compile.nullAnalysis.mode": "automatic",
-	"java.configuration.detectJdksAtStart": false,
-	"java.configuration.updateBuildConfiguration": "automatic",
-	"java.debug.settings.hotCodeReplace": "auto",
-	"java.dependency.packagePresentation": "hierarchical",
-	"java.maxConcurrentBuilds": 12,
-	"java.sources.organizeImports.staticStarThreshold": 1,
-	"terminal.integrated.profiles.linux": {
-		"bash": {
-			"path": "bash",
-			"env": {
-				"JAVA_HOME": "/usr/lib/jvm/java-21-openjdk-amd64"
-			},
-			"args": [
-				"--rcfile",
-				"/home/fernanda/.config/Code/User/globalStorage/pleiades.java-extension-pack-jdk/.bashrc"
-			]
-		},
-		"JavaSE-21 LTS": {
-			"overrideName": true,
-			"env": {
-				"JAVA_HOME": "/usr/lib/jvm/java-21-openjdk-amd64"
-			},
-			"path": "bash",
-			"args": [
-				"--rcfile",
-				"/home/fernanda/.config/Code/User/globalStorage/pleiades.java-extension-pack-jdk/.bashrc"
-			]
-		}
-	},
-	"terminal.integrated.defaultProfile.linux": "JavaSE-21 LTS",
-	"maven.terminal.customEnv": [
-		{
-			"environmentVariable": "JAVA_HOME",
-			"value": "/usr/lib/jvm/java-21-openjdk-amd64"
-		}
-	],
-	"java.import.gradle.java.home": "/usr/lib/jvm/java-21-openjdk-amd64",
-	"maven.executable.path": "/home/fernanda/.config/Code/User/globalStorage/pleiades.java-extension-pack-jdk/maven/latest/bin/mvn",
-	"java.import.gradle.home": "/home/fernanda/.config/Code/User/globalStorage/pleiades.java-extension-pack-jdk/gradle/latest"
 }

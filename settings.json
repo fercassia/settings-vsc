@@ -105,8 +105,7 @@
 	"explorer.confirmDragAndDrop": false,
 	"security.workspace.trust.untrustedFiles": "open",
 	"eslint.useFlatConfig": false,
-	"redhat.telemetry.enabled": true,
-	"workbench.colorTheme": "Omni Dracula Theme Contrast",
+	"workbench.colorTheme": "GitHub Dark Colorblind (Beta)",
 	"editor.indentSize": "tabSize",
 	"editor.linkedEditing": true,
 	"editor.rulers": [
